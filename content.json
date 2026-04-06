@@ -1,0 +1,17 @@
+{
+  "vocab": [
+    { "word": "Administer", "meaning": "Give medicine" },
+    { "word": "Diagnose", "meaning": "Identify disease" },
+    { "word": "Prescribe", "meaning": "Give treatment advice" },
+    { "word": "Monitor", "meaning": "Check regularly" },
+    { "word": "Assess", "meaning": "Evaluate condition" }
+  ],
+
+  "tasks": [
+    "Write a referral letter for a diabetic patient with foot ulcer.",
+    "Write a discharge letter for a patient recovering from surgery.",
+    "Write a referral letter for asthma patient.",
+    "Write a transfer letter for ICU patient.",
+    "Write a follow-up letter for hypertension patient."
+  ]
+}
